@@ -17,5 +17,14 @@ run `export GPG_TTY=$(tty)` and re-run `mvn -Prelease clean deploy`
 
 # Publishing a Release
 
-// TODO
+```bash
+mvn -Prelease release:clean
+mvn -Prelease release:prepare
+```
+Enter in the correct semver, and next release
 
+```bash
+mvn -Prelease release:perform
+```
+
+Then go to https://oss.sonatype.org/ and release from there
